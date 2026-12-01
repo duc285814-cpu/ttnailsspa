@@ -114,9 +114,7 @@
         ],
         "logo": "https://ttnailswarrensburg.com/images/brand-logo.png",
         "telephone": "+1-660-747-2247",
-        "priceRange": "$$",
-        "currenciesAccepted": "USD",
-        "paymentAccepted": "Cash, Credit Card",
+        "slogan": "Proudly a NO MMA, NO HEMA, NO TPO nail salon",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "1125 N. Simpson Dr. Ste L",
@@ -136,7 +134,6 @@
         "openingHoursSpecification": [
           {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"19:00"}
         ],
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "3", "bestRating": "5" },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Nail Salon Services",
@@ -168,91 +165,12 @@
           {"@type":"Question","name":"How do I book an appointment at T-T Nails & Spa?","acceptedAnswer":{"@type":"Answer","text":"Call us at (660) 747-2247 to schedule. We will confirm your service and get you in as soon as possible."}},
           {"@type":"Question","name":"What is Gel X and how is it different from acrylic?","acceptedAnswer":{"@type":"Answer","text":"Gel X uses pre-shaped soft gel tips bonded with gel polish. They are lighter, more flexible, and gentler on your natural nails than traditional acrylics."}},
           {"@type":"Question","name":"How long do nail extensions last?","acceptedAnswer":{"@type":"Answer","text":"With proper care, Gel X and acrylic extensions typically last 3 to 4 weeks. We recommend fill appointments every 2 to 3 weeks."}},
-          {"@type":"Question","name":"Where is T-T Nails & Spa located?","acceptedAnswer":{"@type":"Answer","text":"T-T Nails & Spa is located at 1125 N. Simpson Dr. Ste L, Warrensburg, MO 64093. Free parking is available on-site."}}
+          {"@type":"Question","name":"Where is T-T Nails & Spa located?","acceptedAnswer":{"@type":"Answer","text":"T-T Nails & Spa is located at 1125 N. Simpson Dr. Ste L, Warrensburg, MO 64093."}},
+          {"@type":"Question","name":"Is T-T Nails & Spa a NO MMA, NO HEMA, NO TPO nail salon?","acceptedAnswer":{"@type":"Answer","text":"Yes. T-T Nails & Spa is proud to be a NO MMA, NO HEMA, NO TPO nail salon. Our gel products are HEMA-free and TPO-free, and we use only EMA in our acrylic products, never MMA."}}
         ]
       }
     ]
   }
-
-  // ── Before/After Sliders — Auto-loads before-after-1.jpg … before-after-10.jpg ──
-  (function() {
-    const grid  = document.getElementById('baGrid');
-    const cta   = document.getElementById('baCta');
-    if (!grid) return;
-
-    const MAX   = 10;   // tries up to before-after-10.jpg
-    let loaded  = 0;
-    let tried   = 0;
-
-    function makeSlider(src, idx) {
-      const wrap = document.createElement('div');
-      wrap.className = 'reveal' + (idx > 1 ? ' reveal-delay-' + Math.min(idx - 1, 4) : '');
-      wrap.innerHTML = `
-        <div class="ba-wrap" data-ba>
-          <div class="ba-base" style="background-image:url('${src}')"></div>
-          <div class="ba-before-panel">
-            <div class="ba-before-img" style="background-image:url('${src}')"></div>
-          </div>
-          <div class="ba-handle"><div class="ba-btn">◀▶</div></div>
-          <div class="ba-label before">Before</div>
-          <div class="ba-label after">After</div>
-          ${idx === 1 ? '<div class="ba-hint">✦ Drag to reveal</div>' : ''}
-        </div>`;
-      grid.appendChild(wrap);
-      // Trigger reveal observer for newly added element
-      revealObs.observe(wrap);
-      cta.style.display = 'block';
-    }
-
-    function initSliders(el) {
-      const wrap   = el.querySelector('[data-ba]');
-      if (!wrap) return;
-      const panel  = wrap.querySelector('.ba-before-panel');
-      const handle = wrap.querySelector('.ba-handle');
-      const hint   = wrap.querySelector('.ba-hint');
-      let drag = false;
-
-      function setPos(cx) {
-        const r   = wrap.getBoundingClientRect();
-        const pct = Math.min(Math.max(((cx - r.left) / r.width) * 100, 2), 98);
-        panel.style.width  = pct + '%';
-        handle.style.left  = pct + '%';
-      }
-      wrap.addEventListener('mousedown',  e => { drag=true; if(hint) hint.style.animation='none'; setPos(e.clientX); });
-      window.addEventListener('mousemove',e => { if(drag) setPos(e.clientX); });
-      window.addEventListener('mouseup',  () => drag=false);
-      wrap.addEventListener('touchstart', e => { drag=true; if(hint) hint.style.animation='none'; setPos(e.touches[0].clientX); }, {passive:true});
-      wrap.addEventListener('touchmove',  e => { if(drag) setPos(e.touches[0].clientX); }, {passive:true});
-      wrap.addEventListener('touchend',   () => drag=false);
-    }
-
-    // Use a MutationObserver to attach slider logic as cards are added
-    const mo = new MutationObserver(mutations => {
-      mutations.forEach(m => m.addedNodes.forEach(n => {
-        if (n.nodeType === 1) initSliders(n);
-      }));
-    });
-    mo.observe(grid, { childList: true });
-
-    // Try loading each image; if it loads → add slider, if 404 → skip
-    for (let i = 1; i <= MAX; i++) {
-      (function(idx) {
-        const img = new Image();
-        img.onload = function() {
-          loaded++;
-          makeSlider('images/before-after-' + idx + '.jpg', idx);
-          tried++;
-          if (tried === MAX) mo.disconnect();
-        };
-        img.onerror = function() {
-          tried++;
-          if (tried === MAX) mo.disconnect();
-        };
-        img.src = 'images/before-after-' + idx + '.jpg';
-      })(i);
-    }
-  })();
-
 </script>
 
   <style>
@@ -944,8 +862,8 @@
       </div>
       <div class="hero-right" role="img" aria-label="T-T Nails and Spa luxury pedicure stations interior Warrensburg MO"></div>
       <div class="hero-badge">
-        <div class="stars" aria-hidden="true">★★★★★</div>
-        <div class="badge-text">5-Star Rated Salon</div>
+        <div class="stars" aria-hidden="true" style="font-size:10px;letter-spacing:3px;color:var(--gold)">✦ PROUDLY ✦</div>
+        <div class="badge-text" style="color:var(--charcoal);font-size:11px;line-height:1.5">NO MMA · NO HEMA<br>NO TPO</div>
       </div>
     </section>
   </div>
@@ -954,12 +872,12 @@
     <div class="container">
       <div class="trust-grid">
         <div class="trust-item">
-          <div class="trust-icon" aria-hidden="true">💎</div>
-          <div class="trust-text"><strong>Premium Products</strong><span>Top-quality brands only</span></div>
+          <div class="trust-icon" aria-hidden="true">✓</div>
+          <div class="trust-text"><a href="why-choose-tt-nails-spa-warrensburg.html"><strong>NO MMA · NO HEMA · NO TPO</strong></a><span>Proudly free of all three</span></div>
         </div>
         <div class="trust-item">
           <div class="trust-icon" aria-hidden="true">🧼</div>
-          <div class="trust-text"><strong>Sanitary Standards</strong><span>Sterilized tools, every visit</span></div>
+          <div class="trust-text"><strong>Sanitary Standards</strong><span>Clean tools, every visit</span></div>
         </div>
         <div class="trust-item">
           <div class="trust-icon" aria-hidden="true">✨</div>
@@ -1153,27 +1071,11 @@
       <header class="reviews-header">
         <span class="section-label">Client Love</span>
         <h2 id="reviews-title" class="section-head">What Our Clients Say</h2>
-        <p class="section-sub" style="margin:10px auto 0">Real experiences from real clients in Warrensburg and beyond.</p>
+        <p class="section-sub" style="margin:10px auto 0">See what real clients are saying about T-T Nails &amp; Spa on Google.</p>
       </header>
-      <div class="reviews-grid">
-        <article class="review-card">
-          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="review-text">"Absolutely love this place! My Gel X nails turned out stunning and lasted over three weeks. The staff is so friendly and professional — this is my go-to salon now."</p>
-          <div class="review-author"><div class="review-avatar" aria-hidden="true">S</div><div><div class="review-name">Sarah M.</div><div class="review-meta">Warrensburg, MO · Gel X Extension</div></div></div>
-        </article>
-        <article class="review-card">
-          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="review-text">"The spa pedicure was so relaxing — best I've had! The salon is spotlessly clean and the attention to detail is amazing. Highly recommend to anyone in the area."</p>
-          <div class="review-author"><div class="review-avatar" aria-hidden="true">J</div><div><div class="review-name">Jennifer K.</div><div class="review-meta">Knob Noster, MO · Spa Pedicure</div></div></div>
-        </article>
-        <article class="review-card">
-          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="review-text">"I've tried every nail salon in the area and T-T is by far the best. My acrylic nails look perfect and the nail art they did for my wedding was absolutely beautiful."</p>
-          <div class="review-author"><div class="review-avatar" aria-hidden="true">A</div><div><div class="review-name">Ashley R.</div><div class="review-meta">Whiteman AFB · Acrylic + Nail Art</div></div></div>
-        </article>
-      </div>
+      <!-- Add real client reviews here (with the client's permission) -->
       <div class="reviews-cta">
-        <a href="https://www.google.com/search?q=T-T+Nails+%26+Spa+Warrensburg+MO+reviews" target="_blank" rel="noopener" class="btn btn-outline">Read All Reviews on Google ↗</a>
+        <a href="https://www.google.com/search?q=T-T+Nails+%26+Spa+Warrensburg+MO+reviews" target="_blank" rel="noopener" class="btn btn-outline">Read Our Reviews on Google ↗</a>
       </div>
     </div>
   </section>
@@ -1188,82 +1090,53 @@
         <p class="section-sub reveal" style="margin:10px auto 0">Everything you need to know before your visit to T-T Nails &amp; Spa.</p>
       </div>
       <div class="gk-grid">
-
         <div class="gk-card reveal">
+          <div class="gk-icon">🧪</div>
+          <h4>NO MMA · NO HEMA · NO TPO</h4>
+          <p>Proudly NO MMA, NO HEMA, NO TPO. Our gel products are HEMA-free and TPO-free, and we use only EMA in our acrylics — never MMA. <a href="why-choose-tt-nails-spa-warrensburg.html" style="color:var(--rose-dk);font-weight:700">Learn why →</a></p>
+          <span class="gk-badge green">✓ Proud to Be Free of All Three</span>
+        </div>
+
+        <div class="gk-card reveal reveal-delay-1">
           <div class="gk-icon">🚶‍♀️</div>
           <h4>Walk-Ins Welcome</h4>
           <p>No appointment needed — just come in anytime during business hours. For peak times and nail art, booking ahead is recommended.</p>
           <span class="gk-badge green">✓ No Appointment Needed</span>
         </div>
 
-        <div class="gk-card reveal reveal-delay-1">
-          <div class="gk-icon">💳</div>
-          <h4>Payment Methods</h4>
-          <p>We accept cash, all major credit cards, and debit cards. Payment is collected after your service is complete.</p>
-          <span class="gk-badge gold">Cash &amp; Cards Accepted</span>
-        </div>
-
         <div class="gk-card reveal reveal-delay-2">
-          <div class="gk-icon">🅿️</div>
-          <h4>Free Parking</h4>
-          <p>Plenty of free parking right in front of our suite. Easy in, easy out — no stress getting to your appointment.</p>
-          <span class="gk-badge green">✓ Free On-Site Parking</span>
+          <div class="gk-icon">🕐</div>
+          <h4>Hours &amp; Booking</h4>
+          <p>Open Monday – Saturday, 9:00 AM – 7:00 PM. Call (660) 747-2247 to book or ask any question.</p>
+          <span class="gk-badge gold">Closed Sunday</span>
         </div>
 
         <div class="gk-card reveal reveal-delay-3">
-          <div class="gk-icon">♿</div>
-          <h4>Accessible</h4>
-          <p>Our salon is wheelchair accessible with easy ground-level entry. We want every client to feel comfortable and welcome.</p>
-          <span class="gk-badge green">✓ Wheelchair Accessible</span>
-        </div>
-
-        <div class="gk-card reveal">
           <div class="gk-icon">🧼</div>
           <h4>Sanitary Standards</h4>
-          <p>All tools are sterilized before every client. Pedicure basins are fully sanitized between uses. We use disposable liners for all pedicures.</p>
-          <span class="gk-badge green">✓ Hospital-Grade Sanitation</span>
-        </div>
-
-        <div class="gk-card reveal reveal-delay-1">
-          <div class="gk-icon">⏱</div>
-          <h4>Service Times</h4>
-          <p>Manicure: 30–45 min · Pedicure: 45–60 min · Full set extensions: 60–90 min · Nail art: varies by design complexity.</p>
-          <span class="gk-badge">Plan Your Visit</span>
-        </div>
-
-        <div class="gk-card reveal reveal-delay-2">
-          <div class="gk-icon">👧</div>
-          <h4>Kids Welcome</h4>
-          <p>We love welcoming younger clients! Children are welcome for simple manicures and pedicures with a parent or guardian present.</p>
-          <span class="gk-badge green">✓ Family Friendly</span>
-        </div>
-
-        <div class="gk-card reveal reveal-delay-3">
-          <div class="gk-icon">🌐</div>
-          <h4>Languages Spoken</h4>
-          <p>Our team speaks English and Vietnamese, so every client feels understood and comfortable throughout their service.</p>
-          <span class="gk-badge gold">English &amp; Vietnamese</span>
+          <p>Clean tools and stations are part of every visit. Have a question about how we sanitize? Just ask your technician.</p>
+          <span class="gk-badge green">✓ Cleanliness Matters</span>
         </div>
 
         <div class="gk-card reveal">
+          <div class="gk-icon">⏱</div>
+          <h4>Service Times</h4>
+          <p>Appointment length depends on the service, your nail length, and the design. Ask when you book and we'll tell you how long to plan for.</p>
+          <span class="gk-badge ">Plan Your Visit</span>
+        </div>
+
+        <div class="gk-card reveal reveal-delay-1">
           <div class="gk-icon">💅</div>
           <h4>Nail Removal</h4>
           <p>We offer safe removal of acrylic, gel, and dip powder nails. We never rip or force nails — your nail health always comes first.</p>
           <span class="gk-badge green">✓ Safe Removal Available</span>
         </div>
 
-        <div class="gk-card reveal reveal-delay-1">
+        <div class="gk-card reveal reveal-delay-2">
           <div class="gk-icon">🔁</div>
           <h4>Fill Appointments</h4>
           <p>We recommend fills every 2–3 weeks to keep your extensions looking fresh. Regular clients can call ahead to reserve their preferred time slot.</p>
-          <span class="gk-badge">Every 2–3 Weeks</span>
-        </div>
-
-        <div class="gk-card reveal reveal-delay-2">
-          <div class="gk-icon">🎁</div>
-          <h4>Gift Visits</h4>
-          <p>Treating a friend or family member? Call us and we'll arrange a special visit for your loved one — perfect for birthdays, Mother's Day, or any occasion.</p>
-          <span class="gk-badge gold">Call to Arrange</span>
+          <span class="gk-badge ">Every 2–3 Weeks</span>
         </div>
 
         <div class="gk-card reveal reveal-delay-3">
@@ -1291,6 +1164,10 @@
             <summary>What is the best nail extension product in 2026? <span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-body">One of the best nail extension options in 2026 is Builder Gel, also known as Structure Gel. It is strong, flexible, lightweight, and designed for long-lasting wear.</div>
           </details>
+          <details class="faq-item">
+            <summary>Is T-T Nails &amp; Spa a NO MMA, NO HEMA, NO TPO nail salon? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Yes — we're proud to be a NO MMA, NO HEMA, NO TPO nail salon. Our gel products are HEMA-free and TPO-free, and we use only EMA in our acrylic products, never MMA. <a href="why-choose-tt-nails-spa-warrensburg.html" style="color:var(--rose-dk);font-weight:600">Read what each one means →</a></div>
+          </details>
                     <details class="faq-item">
             <summary>What nail services do you offer in Warrensburg, MO? <span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-body">We offer Gel X extensions, acrylic nails, builder gel, dip powder, manicures, spa pedicures, and custom nail art — all using premium products.</div>
@@ -1313,7 +1190,7 @@
           </details>
           <details class="faq-item">
             <summary>Where is T-T Nails &amp; Spa located? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">We're located at 1125 N. Simpson Dr. Ste L, Warrensburg, MO 64093 — free parking on-site. We serve Warrensburg, Knob Noster, Whiteman AFB, Centerview, and all of Johnson County.</div>
+            <div class="faq-body">We're located at 1125 N. Simpson Dr. Ste L, Warrensburg, MO 64093. We serve Warrensburg, Knob Noster, Whiteman AFB, Centerview, and all of Johnson County.</div>
           </details>
         </div>
       </div>
@@ -1418,8 +1295,7 @@
 
         <a href="best-nail-salon-warrensburg-mo.html" class="reveal blog-card" style="display:block;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);transition:all .3s;text-decoration:none;position:relative">
           <div style="height:180px;overflow:hidden"><img src="images/salon-pedicure-stations-interior.jpg" alt="Best nail salon Warrensburg MO" style="width:100%;height:180px;object-fit:cover" loading="lazy"></div>
-          <div style="position:absolute;top:12px;right:12px;background:var(--rose-dk);color:#fff;font-size:7.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:50px">⭐ #1 Ranked</div>
-          <div style="padding:18px"><span style="font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)">Local SEO · 4 min</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:400;color:var(--charcoal);margin:7px 0;line-height:1.2">The Best Nail Salon in Warrensburg, MO</h3><p style="font-size:12px;color:var(--muted);line-height:1.55;margin-bottom:10px">6 reasons T-T Nails &amp; Spa is #1 in Warrensburg — expert technicians, premium products &amp; luxury atmosphere.</p><span style="font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--rose-dk)">Read →</span></div>
+          <div style="padding:18px"><span style="font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)">Local SEO · 4 min</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:400;color:var(--charcoal);margin:7px 0;line-height:1.2">The Best Nail Salon in Warrensburg, MO</h3><p style="font-size:12px;color:var(--muted);line-height:1.55;margin-bottom:10px">What to look for in a Warrensburg nail salon — and what you can expect at T-T Nails &amp; Spa.</p><span style="font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--rose-dk)">Read →</span></div>
         </a>
 
         <a href="nail-salon-near-whiteman-afb.html" class="reveal reveal-delay-2 blog-card" style="display:block;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);transition:all .3s;text-decoration:none;position:relative">
@@ -1444,15 +1320,16 @@
           <div style="padding:14px"><span style="font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)">Education</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:400;color:var(--charcoal);margin:5px 0 7px;line-height:1.2">Builder Gel vs Acrylic — Builder Gel Wins</h3><span style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--rose-dk)">Read →</span></div>
         </a>
 
-        <a href="nail-shapes-complete-guide-2026.html" class="reveal reveal-delay-2 blog-card" style="display:block;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);transition:all .3s;text-decoration:none">
-          <div style="height:120px;overflow:hidden"><img src="images/client-mint-green-swirl-almond-nails.jpg" alt="Complete nail shape guide 2026" style="width:100%;height:120px;object-fit:cover;object-position:center top" loading="lazy"></div>
-          <div style="padding:14px"><span style="font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)">Nail Guide</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:400;color:var(--charcoal);margin:5px 0 7px;line-height:1.2">Complete Guide to All Nail Shapes 2026</h3><span style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--rose-dk)">Read →</span></div>
+        <a href="why-choose-tt-nails-spa-warrensburg.html" class="reveal reveal-delay-2 blog-card" style="display:block;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);transition:all .3s;text-decoration:none;position:relative">
+          <div style="height:120px;overflow:hidden"><img src="images/salon-interior-pedicure-luxury.jpg" alt="HEMA-free nail salon Warrensburg MO" style="width:100%;height:120px;object-fit:cover" loading="lazy"></div>
+          <div style="position:absolute;top:8px;right:8px;background:#2a7a50;color:#fff;font-size:7px;font-weight:700;letter-spacing:1px;padding:2px 7px;border-radius:50px">✅ Safety</div>
+          <div style="padding:14px"><span style="font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)">Health &amp; Safety</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:400;color:var(--charcoal);margin:5px 0 7px;line-height:1.2">Why We're HEMA-Free, TPO-Free &amp; EMA Only</h3><span style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--rose-dk)">Read →</span></div>
         </a>
 
       </div>
 
       <div style="text-align:center">
-        <a href="blog.html" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#d97e97,var(--rose-dk));color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 28px;border-radius:50px;box-shadow:0 8px 22px rgba(176,84,112,.28)">View All {len(blog_posts)} Articles →</a>
+        <a href="blog.html" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#d97e97,var(--rose-dk));color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 28px;border-radius:50px;box-shadow:0 8px 22px rgba(176,84,112,.28)">View All 17 Articles →</a>
       </div>
     </div>
   </section>
