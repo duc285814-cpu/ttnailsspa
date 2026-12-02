@@ -136,6 +136,20 @@
     .inline-cta .buy-btn{background:#fff;color:var(--rose-dk);box-shadow:0 8px 24px rgba(0,0,0,.15)}
     .inline-cta .buy-note{color:rgba(255,255,255,.88)}
   </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','239322273174630');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Gift Certificate',content_category:'Gift Certificates'});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)fbq('track','Contact');});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=239322273174630&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 <header class="site-header">
@@ -227,12 +241,14 @@
     if (live) { a.href = STRIPE_GIFT_LINK; a.target = '_blank'; a.rel = 'noopener'; a.textContent = '🎁 Buy a Gift Certificate'; }
     a.addEventListener('click', function(){
       if (typeof gtag === 'function') gtag('event', 'gift_certificate_click', { method: live ? 'online_checkout' : 'phone' });
+      if (live && typeof fbq === 'function') fbq('track', 'InitiateCheckout', { content_name: 'Gift Certificate' });
     });
   });
   document.querySelectorAll('.js-buy-img').forEach(function(a){
     if (live) { a.href = STRIPE_GIFT_LINK; a.target = '_blank'; a.rel = 'noopener'; }
     a.addEventListener('click', function(){
       if (typeof gtag === 'function') gtag('event', 'gift_certificate_click', { method: live ? 'online_checkout' : 'phone', placement: 'banner' });
+      if (live && typeof fbq === 'function') fbq('track', 'InitiateCheckout', { content_name: 'Gift Certificate' });
     });
   });
 })();
