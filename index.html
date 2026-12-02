@@ -804,19 +804,12 @@
     .blog-card:hover{transform:translateY(-5px)!important;box-shadow:var(--shadow-lg)!important}
   
     .gift-band{padding:84px 0;background:linear-gradient(135deg,#fbf1ea 0%,#fdf4ef 55%,#f7e8e8 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .gift-band-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+    .gift-band-inner{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
     .gift-band .section-head em{font-style:italic;color:var(--rose-dk)}
     .gift-band .section-sub{max-width:520px;margin-bottom:26px}
-    .cert{max-width:440px;width:100%;margin:0 auto;background:#fff;border-radius:18px;padding:10px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
-    .cert-inner{border:1.5px solid var(--gold);border-radius:12px;padding:26px 26px 20px;text-align:center;background:linear-gradient(160deg,#fffdfb,#fbf1ea)}
-    .cert-kicker{font-size:9px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
-    .cert-brand{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--charcoal);line-height:1.1;margin:8px 0 2px}
-    .cert-sub{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
-    .cert-title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:25px;color:var(--rose-dk);margin-bottom:14px}
-    .cert-line{display:flex;align-items:flex-end;gap:10px;margin:12px 0;text-align:left}
-    .cert-line span{font-weight:600;letter-spacing:1.5px;text-transform:uppercase;font-size:9.5px;width:40px;color:var(--muted)}
-    .cert-line i{flex:1;border-bottom:1px solid rgba(201,169,110,.6);height:1.3em}
-    .cert-foot{font-size:10.5px;color:var(--muted);margin-top:16px;padding-top:12px;border-top:1px dashed rgba(201,169,110,.5)}
+    .gift-banner{display:block;width:100%;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);line-height:0;background:#e9ded6}
+    .gift-banner img{display:block;width:100%;height:auto;aspect-ratio:16/9;transition:transform .5s ease}
+    .gift-banner:hover img{transform:scale(1.015)}
     .brand-text,.call-btn{white-space:nowrap}
     @media (max-width:1280px){.desktop-nav{gap:22px}.desktop-nav a{letter-spacing:1.6px}}
     @media (max-width:1100px){.desktop-nav{gap:16px}.desktop-nav a{letter-spacing:1.2px;font-size:10px}.call-btn{padding:10px 15px;font-size:11px}}
@@ -1098,17 +1091,9 @@
         <p class="section-sub">A T-T Nails &amp; Spa gift certificate is the perfect Christmas, birthday or thank-you gift. Add your recipient's name and a personal note when you order.</p>
         <a href="/giftcertificate/" class="btn btn-primary">🎁 Gift Certificates</a>
       </div>
-      <div class="cert reveal" aria-hidden="true">
-        <div class="cert-inner">
-          <span class="cert-kicker">✦ Gift Certificate ✦</span>
-          <div class="cert-brand">T-T Nails &amp; Spa</div>
-          <div class="cert-sub">Elite Nail Care Solutions</div>
-          <div class="cert-title">A gift of beautiful nails</div>
-          <div class="cert-line"><span>To</span><i></i></div>
-          <div class="cert-line"><span>From</span><i></i></div>
-          <div class="cert-foot">1125 N. Simpson Dr. Ste L · Warrensburg, MO · (660) 747-2247</div>
-        </div>
-      </div>
+      <a href="/giftcertificate/" class="gift-banner reveal">
+        <img src="/images/gift-certificate-banner.jpg" srcset="/images/gift-certificate-banner-960.jpg 960w, /images/gift-certificate-banner.jpg 1920w" sizes="(min-width:861px) 620px, 94vw" width="1920" height="1080" alt="A Gift of Relaxation: T-T Nails &amp; Spa gift certificate with a red holiday ribbon. Buy a gift certificate online at ttnailswarrensburg.com/giftcertificate" loading="lazy"/>
+      </a>
     </div>
   </section>
 
