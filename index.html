@@ -110,7 +110,7 @@
       "@id": "https://ttnailswarrensburg.com/#business",
       "name": "T-T Nails & Spa",
       "foundingDate": "2010",
-      "alternateName": "T-T Nails and Spa",
+      "alternateName": ["T-T Nails and Spa", "T&T Nails & Spa", "TT Nails & Spa", "T and T Nails"],
       "description": "Nail salon serving Warrensburg, MO since 2010 — over 16 years in business under the same owner. Offering Gel X extensions, acrylic nails, builder gel, dip powder, manicures, pedicures, spa pedicures, and custom nail art.",
       "url": "https://ttnailswarrensburg.com/",
       "image": [
@@ -131,8 +131,8 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 38.7628,
-        "longitude": -93.736
+        "latitude": 38.7824825,
+        "longitude": -93.7352394
       },
       "areaServed": [
         {
@@ -301,7 +301,7 @@
           }
         ]
       },
-      "sameAs": ["https://www.instagram.com/ttnailsw/", "https://www.facebook.com/ttnail", "https://www.tiktok.com/@ttnailswarrensburg"],
+      "sameAs": ["https://maps.google.com/?cid=8429987351878315620", "https://www.instagram.com/ttnailsw/", "https://www.facebook.com/ttnail", "https://www.tiktok.com/@ttnailswarrensburg"],
       "hasMap": "https://www.google.com/maps?q=1125+N+Simpson+Dr+Ste+L+Warrensburg+MO+64093"
     },
     {
@@ -537,7 +537,8 @@
     .review-avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--rose-lt),var(--gold-lt));display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;color:var(--rose-dk);flex-shrink:0}
     .review-name{font-size:13px;font-weight:700;color:var(--charcoal)}
     .review-meta{font-size:11px;color:var(--muted)}
-    .reviews-cta{text-align:center;margin-top:40px}
+    .reviews-cta{text-align:center;margin-top:40px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .review-card{margin:0}.review-text{quotes:none}
 
     .faq-section{padding:80px 0}
     .faq-inner{display:grid;grid-template-columns:1fr 1.6fr;gap:60px;align-items:start}
@@ -1344,11 +1345,43 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <header class="reviews-header">
         <span class="section-label">Client Love</span>
         <h2 id="reviews-title" class="section-head">What Our Clients Say</h2>
-        <p class="section-sub" style="margin:10px auto 0">See what real clients are saying about T-T Nails &amp; Spa on Google.</p>
+        <p class="section-sub" style="margin:10px auto 0">Rated <strong>4.5 ★ by 450+ clients on Google</strong>. Whether you know us as T-T Nails, T&amp;T Nails, TT Nails or T and T Nails, here’s what Warrensburg says about us.</p>
       </header>
-      <!-- Add real client reviews here (with the client's permission) -->
+      <div class="reviews-grid">
+        <figure class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">“This nail salon is awesome!! Firstly, the place is beautiful. They are so nice. And best of all they take their time on your nails, they do not rush to just get to the next client. … My nails came out even better than I had hoped.”</blockquote>
+          <figcaption class="review-author"><div class="review-avatar">J</div><div><div class="review-name">Jennifer Z.</div><div class="review-meta">Google review</div></div></figcaption>
+        </figure>
+        <figure class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">“I’ve been coming here over a year now and really like it. Started off with acrylic but switched to builder gel and my nails feel better. … Also, never have any issues with scheduling an appt same day.”</blockquote>
+          <figcaption class="review-author"><div class="review-avatar">N</div><div><div class="review-name">Nizhony D.</div><div class="review-meta">Google review</div></div></figcaption>
+        </figure>
+        <figure class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">“Super relaxing environment. Just for reference we have been to almost every nail salon around the Higginsville area and this is the best one so far. Will return for our biweekly fills.”</blockquote>
+          <figcaption class="review-author"><div class="review-avatar">A</div><div><div class="review-name">Ashley H.</div><div class="review-meta">Google review</div></div></figcaption>
+        </figure>
+        <figure class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">“Went today and they got me in very quick as a walk in! I had Lee and he was amazing! Very kind and did a true work of art job!! … 10/10 recommend!!!”</blockquote>
+          <figcaption class="review-author"><div class="review-avatar">J</div><div><div class="review-name">Jordyn W.</div><div class="review-meta">Google review</div></div></figcaption>
+        </figure>
+        <figure class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">“I went in today to get an engagement nail set, as I have my engagement photography session this sunday and Don absolutely killed it!! … would 100% recommend TT to anyone.”</blockquote>
+          <figcaption class="review-author"><div class="review-avatar">A</div><div><div class="review-name">Allison F.</div><div class="review-meta">Google review</div></div></figcaption>
+        </figure>
+        <figure class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">“Hands down best nail salon! I’ve been going to T &amp; T for several years now and have never left disappointed. I love going to see Kiwi every month she gives me the best nail designs!”</blockquote>
+          <figcaption class="review-author"><div class="review-avatar">K</div><div><div class="review-name">Kaitlyn W.</div><div class="review-meta">Google review</div></div></figcaption>
+        </figure>
+      </div>
       <div class="reviews-cta">
-        <a href="https://www.google.com/search?q=T-T+Nails+%26+Spa+Warrensburg+MO+reviews" target="_blank" rel="noopener" class="btn btn-outline">Read Our Reviews on Google ↗</a>
+        <a href="reviews.html" class="btn btn-primary">Read More Client Reviews</a>
+        <a href="https://maps.google.com/?cid=8429987351878315620" target="_blank" rel="noopener" class="btn btn-outline">All Reviews on Google ↗</a>
       </div>
     </div>
   </section>
@@ -1700,6 +1733,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
           <li>Warrensburg, MO 64093</li>
           <li><a href="tel:+16607472247">(660) 747-2247</a></li>
           <li><a href="/giftcertificate/">Gift Certificates</a></li>
+          <li><a href="reviews.html">Client Reviews</a></li>
           <li style="margin-top:8px; color:rgba(255,255,255,.4)">Mon – Sat: 9am – 7pm</li>
           <li style="color:rgba(255,255,255,.4)">Sunday: Closed</li>
         </ul>
@@ -1736,7 +1770,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button class="lb-close" id="lbClose" aria-label="Close">×</button>
   <button class="lb-prev" id="lbPrev" aria-label="Previous">‹</button>
-  <img class="lightbox-img" id="lbImg" src="" alt="">
+  <img class="lightbox-img" id="lbImg" src="" alt="Enlarged nail art photo from T-T Nails &amp; Spa">
   <button class="lb-next" id="lbNext" aria-label="Next">›</button>
   <div class="lb-counter" id="lbCounter"></div>
   <div class="lb-caption" id="lbCaption"></div>
@@ -1747,14 +1781,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   💅 Book Now
 </a>
 
-<!-- ══ LIGHTBOX ═════════════════════════════════════════════ -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
-  <button class="lb-prev" id="lbPrev" aria-label="Previous">‹</button>
-  <img class="lightbox-img" id="lbImg" src="" alt="">
-  <button class="lb-next" id="lbNext" aria-label="Next">›</button>
-  <div class="lb-counter" id="lbCounter"></div>
-  <div class="lb-caption" id="lbCaption"></div>
 </div>
 
 <script>
