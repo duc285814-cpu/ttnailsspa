@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://ttnailswarrensburg.com/blog.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -252,5 +252,41 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ttnailswarrensburg.com/how-long-does-builder-gel-last.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ttnailswarrensburg.com/images/builder-gel-extension.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ttnailswarrensburg.com/dip-powder-nails-warrensburg-mo.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ttnailswarrensburg.com/images/dip-powder.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ttnailswarrensburg.com/nail-art-designs-warrensburg-mo.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ttnailswarrensburg.com/images/client-orange-pink-daisy-swirl-nail-art.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ttnailswarrensburg.com/mens-manicure-pedicure-warrensburg-mo.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ttnailswarrensburg.com/images/salon-pedicure-stations-interior.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
