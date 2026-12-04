@@ -59,8 +59,9 @@
   <style>
     :root{
       --cream:#fdf8f3;--cream2:#f9f2ea;
-      --rose:#c96b83;--rose-dk:#b05470;--rose-lt:#e8a0b0;
-      --gold:#c9a96e;--gold-lt:#e8d5b0;
+      --rose:#c96b83;--rose-dk:#a24764;--rose-lt:#e8a0b0;
+      --gold:#c9a96e;
+      --gold-tx:#85672f;--gold-lt:#e8d5b0;
       --charcoal:#1e1618;--text:#2d2020;--muted:#7a6060;
       --line:rgba(201,169,110,.22);
       --shadow-sm:0 4px 20px rgba(100,60,60,.07);
@@ -79,11 +80,11 @@
     .site-header{background:rgba(253,248,243,.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--line);padding:0 28px;display:flex;align-items:center;justify-content:space-between;min-height:72px;position:sticky;top:0;z-index:99}
     .header-brand{display:flex;flex-direction:column;gap:2px}
     .header-brand .name{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--charcoal)}
-    .header-brand .sub{font-size:7.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+    .header-brand .sub{font-size:7.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-tx)}
     .header-nav{display:flex;gap:28px;align-items:center}
     .header-nav a{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);transition:color .2s}
     .header-nav a:hover{color:var(--rose-dk)}
-    .header-cta{background:linear-gradient(135deg,#d97e97,var(--rose-dk));color:#fff;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:10px 18px;border-radius:50px;box-shadow:0 6px 18px rgba(176,84,112,.28);transition:all .25s}
+    .header-cta{background:linear-gradient(135deg,#b05470,var(--rose-dk));color:#fff;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:10px 18px;border-radius:50px;box-shadow:0 6px 18px rgba(176,84,112,.28);transition:all .25s}
     .header-cta:hover{transform:translateY(-1px)}
 
     /* HERO */
@@ -109,7 +110,7 @@
     .post-body ul{margin:0 0 18px 0;padding-left:0;list-style:none}
     .post-body ul li{font-size:15px;color:#3a2828;line-height:1.7;padding:8px 0 8px 26px;position:relative;border-bottom:1px solid rgba(236,220,220,.5)}
     .post-body ul li:last-child{border-bottom:none}
-    .post-body ul li::before{content:'✦';position:absolute;left:0;color:var(--gold);font-size:10px;top:12px}
+    .post-body ul li::before{content:'✦';position:absolute;left:0;color:var(--gold-tx);font-size:10px;top:12px}
 
     /* WIN BANNER */
     .win-banner{
@@ -120,7 +121,7 @@
     }
     .win-trophy{font-size:48px;flex-shrink:0}
     .win-banner h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400;color:#fff;margin-bottom:6px}
-    .win-banner p{font-size:14px;color:rgba(255,255,255,.82);margin:0;line-height:1.6}
+    .win-banner p{font-size:14px;color:rgba(255,255,255,.95);margin:0;line-height:1.6}
 
     /* REASON CARDS */
     .reasons-grid{display:grid;gap:16px;margin:28px 0}
@@ -175,7 +176,7 @@
     /* INLINE CTA */
     .inline-cta{background:linear-gradient(135deg,#3a9a6a 0%,#1f6b47 100%);border-radius:var(--radius-md);padding:32px;text-align:center;margin:36px 0;box-shadow:0 12px 36px rgba(42,122,80,.30)}
     .inline-cta h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:400;color:#fff;margin-bottom:10px}
-    .inline-cta p{font-size:14px;color:rgba(255,255,255,.85);margin-bottom:22px}
+    .inline-cta p{font-size:14px;color:rgba(255,255,255,.95);margin-bottom:22px}
     .cta-btn-white{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#1f6b47;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 28px;border-radius:50px;box-shadow:0 8px 24px rgba(0,0,0,.15);transition:all .25s}
     .cta-btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.2)}
 
@@ -196,10 +197,10 @@
     .sidebar-card ul{list-style:none;display:grid;gap:10px}
     .sidebar-card ul li a{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px;transition:color .2s}
     .sidebar-card ul li a:hover{color:var(--rose-dk)}
-    .sidebar-card ul li a::before{content:'→';color:var(--gold);font-size:12px}
+    .sidebar-card ul li a::before{content:'→';color:var(--gold-tx);font-size:12px}
     .sidebar-book{background:linear-gradient(135deg,#f0f9f4,var(--cream2));border:1px solid rgba(42,122,80,.2);border-radius:var(--radius-md);padding:24px;text-align:center;margin-bottom:20px}
     .sidebar-book .salon-name{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:500;color:var(--charcoal);margin-bottom:4px}
-    .sidebar-book .salon-sub{font-size:9px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:block}
+    .sidebar-book .salon-sub{font-size:9px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-tx);margin-bottom:16px;display:block}
     .sidebar-book .hours{font-size:12px;color:var(--muted);margin-bottom:16px;line-height:1.6}
     .sidebar-book .phone{display:block;font-size:17px;font-weight:700;color:var(--charcoal);margin-bottom:14px}
     .btn-book{display:block;width:100%;background:linear-gradient(135deg,#3a9a6a,#2d8a5e);color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:12px;border-radius:50px;text-align:center;box-shadow:0 8px 22px rgba(42,122,80,.32);transition:all .25s}
@@ -212,9 +213,9 @@
     .related-item-meta{font-size:10px;color:var(--muted);margin-top:3px}
 
     /* FOOTER */
-    .post-footer{background:var(--charcoal);color:rgba(255,255,255,.6);padding:40px 28px;text-align:center;font-size:13px;margin-top:60px}
+    .post-footer{background:var(--charcoal);color:rgba(255,255,255,.88);padding:40px 28px;text-align:center;font-size:13px;margin-top:60px}
     .post-footer .footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:400;color:#fff;display:block;margin-bottom:4px}
-    .post-footer .footer-brand-sub{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:16px}
+    .post-footer .footer-brand-sub{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-tx);display:block;margin-bottom:16px}
     .post-footer a{color:var(--rose-lt);transition:color .2s}
     .post-footer a:hover{color:#fff}
     .footer-links{display:flex;gap:24px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
